@@ -21,12 +21,12 @@ This document outlines our company's engineering job ladder, providing clear, me
 
 Our engineering ladder consists of six levels for individual contributors:
 
-Junior Engineer (L1)
-Mid-level Engineer (L2)
-Senior Engineer (L3)
-Staff Engineer (L4)
-Principal Engineer (L5)
-Distinguished Engineer (L6)
+* Junior Engineer (L1)
+* Mid-level Engineer (L2)
+* Senior Engineer (L3)
+* Staff Engineer (L4)
+* Principal Engineer (L5)
+* Distinguished Engineer (L6)
 
 Note: This ladder focuses on individual contributor roles. A separate management track exists for those interested in engineering management positions (e.g., Engineering Manager, Director of Engineering, VP of Engineering). Typically, engineers at L3 (Senior Engineer) and above may be considered for management roles, depending on their interests and the organization's needs.
 
